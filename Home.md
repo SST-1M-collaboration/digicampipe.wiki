@@ -1,1 +1,1 @@
-Welcome to the digicampipe wiki!
+Refer to the private wikipage.
